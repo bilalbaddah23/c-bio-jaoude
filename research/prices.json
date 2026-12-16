@@ -1,0 +1,36 @@
+{
+  "brand": "C Bio Jaoude",
+  "products": [
+    {
+      "title": "Olive Oil (Bottle) \u2013 C. Bio Jaoude",
+      "url": "https://madebynaturelb.com/shop/olive-oil-bottle-c-bio-jaoude/",
+      "image": "https://madebynaturelb.com/wp-content/uploads/2023/08/2435815826-scaled.jpg",
+      "price": "15.00",
+      "file": "olive-oil-bottle-c-bio-jaoude.jpg"
+    },
+    {
+      "title": "Vinegar Apple (Jar) \u2013 C. Bio Jaoude",
+      "url": "https://madebynaturelb.com/shop/vinegar-apple-jar-c-bio-jaoude/",
+      "image": "https://madebynaturelb.com/wp-content/uploads/2023/08/2436019478-scaled.jpg",
+      "price": "3.50",
+      "file": "vinegar-apple-jar-c-bio-jaoude.jpg"
+    },
+    {
+      "title": "Molasse Carob (Jar) \u2013 C. Bio Jaoude",
+      "url": "https://madebynaturelb.com/shop/molasse-carob-jar-c-bio-jaoude/",
+      "image": "https://madebynaturelb.com/wp-content/uploads/2023/08/2436020135-1-scaled.jpg",
+      "price": "3.50",
+      "file": "molasse-carob-jar-c-bio-jaoude.jpg"
+    },
+    {
+      "title": "Honey Raw (Jar) \u2013 C. Bio Jaoude",
+      "url": "https://madebynaturelb.com/shop/honey-raw-jar-c-bio-jaoude/",
+      "image": "https://madebynaturelb.com/wp-content/uploads/2023/08/2435821126-1-scaled.jpg",
+      "price": "20.00",
+      "file": "honey-raw-jar-c-bio-jaoude.jpg"
+    }
+  ],
+  "currency": "USD",
+  "checked": "2026-12-16",
+  "marketplace": "https://madebynaturelb.com/shop/?filter_brands=c-bio-jaoude-3"
+}
