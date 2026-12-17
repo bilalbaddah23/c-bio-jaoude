@@ -1,36 +1,88 @@
 {
   "brand": "C Bio Jaoude",
+  "contactMode": "marketplace",
+  "phone": "",
+  "displayPhone": "",
+  "instagram": "",
+  "marketplace": "https://madebynaturelb.com/shop/?filter_brands=c-bio-jaoude-3",
+  "category": "Oil and honey",
+  "tagline": "From grove to table",
+  "intro": "Start with olive oil and apple vinegar for a dressing, or reach for carob molasses and raw honey to sweeten breakfast.",
+  "about": "C Bio Jaoude offers olive oil, vinegars, molasses and honey, made in Lebanon. Every product is listed on Made by Nature, ready to order.",
+  "hours": "",
+  "hero": "/images/olive-oil-bottle-c-bio-jaoude.jpg",
+  "story": "/images/vinegar-apple-jar-c-bio-jaoude.jpg",
+  "galleryImages": [],
   "products": [
     {
-      "title": "Olive Oil (Bottle) \u2013 C. Bio Jaoude",
-      "url": "https://madebynaturelb.com/shop/olive-oil-bottle-c-bio-jaoude/",
-      "image": "https://madebynaturelb.com/wp-content/uploads/2023/08/2435815826-scaled.jpg",
-      "price": "15.00",
-      "file": "olive-oil-bottle-c-bio-jaoude.jpg"
+      "id": "olive-oil-bottle",
+      "name": "Olive Oil (Bottle)",
+      "collection": "Olive oil",
+      "audience": "Discover",
+      "family": "",
+      "description": "Olive Oil (Bottle), from C Bio Jaoude. Order it on Made by Nature: tap Buy now, choose the quantity and check out.",
+      "notes": [],
+      "price": 15.0,
+      "sizes": [
+        "Confirm with store"
+      ],
+      "images": [
+        "/images/olive-oil-bottle-c-bio-jaoude.jpg"
+      ],
+      "source": "https://madebynaturelb.com/shop/olive-oil-bottle-c-bio-jaoude/"
     },
     {
-      "title": "Vinegar Apple (Jar) \u2013 C. Bio Jaoude",
-      "url": "https://madebynaturelb.com/shop/vinegar-apple-jar-c-bio-jaoude/",
-      "image": "https://madebynaturelb.com/wp-content/uploads/2023/08/2436019478-scaled.jpg",
-      "price": "3.50",
-      "file": "vinegar-apple-jar-c-bio-jaoude.jpg"
+      "id": "vinegar-apple-jar",
+      "name": "Vinegar Apple (Jar)",
+      "collection": "Vinegars",
+      "audience": "Discover",
+      "family": "",
+      "description": "Vinegar Apple (Jar), from C Bio Jaoude. Order it on Made by Nature: tap Buy now, choose the quantity and check out.",
+      "notes": [],
+      "price": 3.5,
+      "sizes": [
+        "Confirm with store"
+      ],
+      "images": [
+        "/images/vinegar-apple-jar-c-bio-jaoude.jpg"
+      ],
+      "source": "https://madebynaturelb.com/shop/vinegar-apple-jar-c-bio-jaoude/"
     },
     {
-      "title": "Molasse Carob (Jar) \u2013 C. Bio Jaoude",
-      "url": "https://madebynaturelb.com/shop/molasse-carob-jar-c-bio-jaoude/",
-      "image": "https://madebynaturelb.com/wp-content/uploads/2023/08/2436020135-1-scaled.jpg",
-      "price": "3.50",
-      "file": "molasse-carob-jar-c-bio-jaoude.jpg"
+      "id": "molasse-carob-jar",
+      "name": "Molasse Carob (Jar)",
+      "collection": "Molasses",
+      "audience": "Discover",
+      "family": "",
+      "description": "Molasse Carob (Jar), from C Bio Jaoude. Order it on Made by Nature: tap Buy now, choose the quantity and check out.",
+      "notes": [],
+      "price": 3.5,
+      "sizes": [
+        "Confirm with store"
+      ],
+      "images": [
+        "/images/molasse-carob-jar-c-bio-jaoude.jpg"
+      ],
+      "source": "https://madebynaturelb.com/shop/molasse-carob-jar-c-bio-jaoude/"
     },
     {
-      "title": "Honey Raw (Jar) \u2013 C. Bio Jaoude",
-      "url": "https://madebynaturelb.com/shop/honey-raw-jar-c-bio-jaoude/",
-      "image": "https://madebynaturelb.com/wp-content/uploads/2023/08/2435821126-1-scaled.jpg",
-      "price": "20.00",
-      "file": "honey-raw-jar-c-bio-jaoude.jpg"
+      "id": "honey-raw-jar",
+      "name": "Honey Raw (Jar)",
+      "collection": "Honey",
+      "audience": "Discover",
+      "family": "",
+      "description": "Honey Raw (Jar), from C Bio Jaoude. Order it on Made by Nature: tap Buy now, choose the quantity and check out.",
+      "notes": [],
+      "price": 20.0,
+      "sizes": [
+        "Confirm with store"
+      ],
+      "images": [
+        "/images/honey-raw-jar-c-bio-jaoude.jpg"
+      ],
+      "source": "https://madebynaturelb.com/shop/honey-raw-jar-c-bio-jaoude/"
     }
   ],
-  "currency": "USD",
-  "checked": "2026-12-16",
-  "marketplace": "https://madebynaturelb.com/shop/?filter_brands=c-bio-jaoude-3"
+  "services": [],
+  "branches": []
 }
